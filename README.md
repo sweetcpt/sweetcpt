@@ -1,32 +1,19 @@
-# Hi there, I'm Kainan! 👋
+# Kainan
 
-I'm a student interested in **Cloud Engineering, Open Source, and AI Agents**.
+Student interested in cloud infrastructure, self-hosted services, and open-source tools.
 
-I enjoy building things, experimenting with new technologies, and making ideas actually work. Always curious, always exploring. 🚀
+I learn best by building and running things myself: deploying services, automating repetitive tasks, and fixing problems when they show up.
 
-### 🔭 What I'm up to
+## Projects
 
-- 🔭 **Currently working on:** Building useful tools, automation workflows, and my own Japanese lyrics translation website.
-- 🌱 **Currently learning:** Cloud Engineering, Linux, Docker, Git, DevOps, and AI-powered infrastructure.
-- 👯 **Looking to collaborate on:** Open-source projects, AI Agents, developer tools, and fun automation ideas.
-- 🤔 **Looking for help with:** Building reliable systems and discovering better ways to automate things.
-- 💬 **Ask me about:** Linux, Docker, Cloudflare, GitHub, Python automation, Japanese music, and idol culture!
-- 📫 **How to reach me:** Feel free to connect with me through GitHub or start a discussion.
-- ⚡ **Fun fact:** 気になったことは、とりあえず自分で試してみたいタイプです。好きな日本語の歌詞を翻訳するために、自分のウェブサイトまで作っちゃいました。🎧
+- [jp-lyrics-idol](https://github.com/sweetcpt/jp-lyrics-idol) — An Agent Skill for translating Japanese idol and J-pop lyrics into Chinese.
+- [spotistats](https://github.com/sweetcpt/spotistats) — My fork of Spotistats, with Chinese localization.
+- [timetree-sync-action](https://github.com/sweetcpt/timetree-sync-action) — A GitHub Actions workflow for syncing TimeTree events to Google Calendar.
 
-### 🛠️ Interests
+## Tools I use
 
-- ☁️ Cloud Computing & DevOps
-- 🐧 Linux & Self-hosting
-- 🐳 Docker & Automation
-- 🤖 AI Agents & Open Source
-- 🎵 Japanese Music & Idol Culture
+Linux · Docker · Cloudflare · Python · Go · TypeScript · GitHub Actions
 
-### 🌐 Find me
+## Outside tech
 
-- GitHub: [@sweetcpt](https://github.com/sweetcpt)
-
----
-
-*まだまだ勉強中。一歩ずつ、実際に手を動かして成長していきます。*
-
+Japanese music, live shows, travel, and translating lyrics.
